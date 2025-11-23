@@ -1,0 +1,29 @@
+let navbar = document.querySelector('.navbar');
+
+document.querySelector('#bars-btn').onclick = () =>{
+    navbar.classList.toggle('active');
+    searchform.classList.remove('active');
+    cartItem.classList.remove('active');
+}
+
+let searchform = document.querySelector('.search-form');
+
+document.querySelector('#search-btn').onclick = () =>{
+    searchform.classList.toggle('active');
+    cartItem.classList.remove('active');
+    navbar.classList.remove('active');
+}
+
+let cartItem = document.querySelector('.cart-items-container');
+
+document.querySelector('#cart-btn').onclick = () =>{
+    cartItem.classList.toggle('active');
+    searchform.classList.remove('active');
+    navbar.classList.remove('active');
+}
+
+window.onsrcroll = () =>{
+    navbar.classList.remove('active');
+    searchform.classList.remove('active');
+    cartItem.classList.remove('active');
+}
